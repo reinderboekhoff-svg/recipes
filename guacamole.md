@@ -3,7 +3,7 @@
 ## Ingredients
 
 - 2 avocado
-- lemon
+- 1 lime
 - salt
 - chili
 
